@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - VoiceTranscribe & Translate</title>
+  <title>Privacy Policy - Transcribe AI: Voice to Text</title>
   <style>
     :root {
       --primary: #4F46E5;
@@ -110,79 +110,84 @@
 
   <div class="container">
     <div class="badge">Official Policy</div>
-    <h1>Privacy Policy for VoiceTranscribe & Translate</h1>
-    <div class="effective-date">Last Updated and Effective Date: November 1, 2026</div>
-
-    <div class="highlight-box">
-      <strong>Summary:</strong> VoiceTranscribe ("we", "our", or "the application") is committed to protecting your privacy. The application performs real-time speech transcription and translation. Your audio and transcripts are processed strictly to provide the requested transcription and translation functionality, and your history is stored locally on your device.
+    <h1>Privacy Policy for Transcribe AI: Voice to Text</h1>
+    <div class="effective-date">
+      Last Updated and Effective Date: December 9, 2026<br>
+      Developer: <strong>IKIO</strong> (Legal Name: <strong>KHOUAIT ISMAIL</strong>) &bull; Package ID: <code>com.ismailk.voicetranscribe</code>
     </div>
 
-    <h2>1. Introduction</h2>
-    <p>This Privacy Policy explains how VoiceTranscribe & Translate (Application ID: <code>com.ismail.voicetranscribe</code>) collects, uses, processes, and protects your information when you use our mobile application. By installing and using VoiceTranscribe, you consent to the practices described in this policy.</p>
+    <div class="highlight-box">
+      <strong>Summary:</strong> This Privacy Policy applies to the mobile application <strong>Transcribe AI: Voice to Text</strong> (<code>com.ismailk.voicetranscribe</code>), developed and published by <strong>IKIO</strong> (<strong>KHOUAIT ISMAIL</strong>). The application provides real-time speech transcription and translation without requiring user registration, passwords, or personal account logins.
+    </div>
+
+    <h2>1. Introduction &amp; Scope</h2>
+    <p><strong>IKIO</strong> (<strong>KHOUAIT ISMAIL</strong>, "we", "our", or "the Developer") operates the <strong>Transcribe AI: Voice to Text</strong> Android application (Application ID: <code>com.ismailk.voicetranscribe</code>). This Privacy Policy explains how information is collected, processed, used, and protected when you use <strong>Transcribe AI: Voice to Text</strong>.</p>
 
     <h2>2. Permissions and Audio Processing</h2>
-    <p>VoiceTranscribe requires specific device permissions to deliver its core features:</p>
+    <p><strong>Transcribe AI: Voice to Text</strong> requests only the device permissions needed for speech transcription and translation:</p>
     <ul>
-      <li><strong>RECORD_AUDIO (Microphone Access):</strong> The microphone permission is required exclusively when you activate the microphone button to convert your spoken words into written text or translate speech in real time. We do not listen to, record, or monitor background conversations when the microphone is inactive.</li>
-      <li><strong>On-Device and Ephemeral Voice Processing:</strong> Real-time speech recognition is processed through Android's system speech recognition service (Google Speech Services). When cloud transcription fallback is utilized, temporary audio snippets are uploaded strictly to generate textual transcripts and are not retained for long-term storage or surveillance.</li>
-      <li><strong>MODIFY_AUDIO_SETTINGS:</strong> Used solely to calculate live audio volume levels for the dynamic visual waveform and configure audio playback through device speakers.</li>
+      <li><strong>RECORD_AUDIO (Microphone Access):</strong> Used strictly when you tap the microphone/start control to transcribe speech into text or translate spoken phrases in real time. We do not record or monitor audio in the background when transcription is inactive.</li>
+      <li><strong>Speech Recognition Processing:</strong> Real-time speech recognition uses Android's built-in speech recognition service (Google Speech Services). When an offline language pack is unavailable or cloud transcription fallback is used, temporary audio is processed strictly to return your text transcript and is not retained by us.</li>
+      <li><strong>MODIFY_AUDIO_SETTINGS:</strong> Used to support live microphone level visualization and audio playback through your device speakers.</li>
     </ul>
 
-    <h2>3. Text Translation & External Communication</h2>
-    <p>To provide simultaneous translation across 22 global languages, text generated from your speech or typed into the translation box is transmitted over secure, encrypted HTTPS connections to external translation APIs:</p>
+    <h2>3. Text Translation Services</h2>
+    <p>When translating text across supported languages, only the transcribed or typed text you choose to translate is sent over encrypted HTTPS connections to translation services:</p>
     <ul>
-      <li><strong>Google Translate Public API:</strong> Processes text strings to return instant translation in the selected target language.</li>
-      <li><strong>MyMemory Translated API:</strong> Serves as a backup translation gateway if primary translation channels encounter network timeouts.</li>
-    </ul>
-    <p>These translation queries contain only the text you choose to speak or translate and do not contain personal identifiers such as your phone number, device IMEI, or physical location.</p>
-
-    <h2>4. User Profile and Registration Data</h2>
-    <p>VoiceTranscribe does not require account creation, passwords, phone numbers, or social media logins to operate.</p>
-    <ul>
-      <li><strong>Display Name:</strong> Upon initial launch, the user is invited to provide a display name (e.g., "John" or "User") to personalize the application experience.</li>
-      <li><strong>Local Storage:</strong> This name is saved locally on your device within encrypted sandbox storage (AsyncStorage).</li>
-      <li><strong>Anonymous Installation Counter:</strong> When a user enters their name and starts the app, a one-time HTTPS request is transmitted to a private Google Apps Script endpoint to increment an aggregate user installation count in a Google Spreadsheet. No financial data, contacts, or passwords are transmitted.</li>
+      <li><strong>Google Translate API:</strong> Processes text strings to return translations in your selected language.</li>
+      <li><strong>MyMemory Translated API:</strong> Used as a backup translation service if the primary service times out.</li>
     </ul>
 
-    <h2>5. Local Data Storage & User Control</h2>
-    <p>Your privacy and control over your data are paramount:</p>
+    <h2>4. No Account Creation &amp; Device Identifiers</h2>
+    <p><strong>Transcribe AI: Voice to Text</strong> does not require account creation, email sign-in, usernames, or passwords. We do not collect personal information such as your real name, email address, phone number, or contacts through the app.</p>
     <ul>
-      <li><strong>Saved Transcripts & History:</strong> Any transcript or translation that you choose to save is stored locally in the application's isolated private sandbox directory on your device.</li>
-      <li><strong>Data Deletion:</strong> You retain complete control over your saved records. You can delete individual transcript records at any time or use the <strong>"Clear All History"</strong> button in the History tab to permanently delete all saved entries immediately.</li>
-      <li><strong>App Uninstall:</strong> Uninstalling the application completely erases all local database records, cache files, and user preferences from your device.</li>
+      <li><strong>Device or Other IDs (App Functionality, Analytics &amp; Fraud Prevention):</strong> The app generates or reads an Android device identifier (<code>deviceId</code> / <code>deviceHash</code>) strictly for:
+        <ul>
+          <li>Maintaining an anonymous sequential session counter (e.g., <code>User 1</code>, <code>User 2</code>) via Google Apps Script.</li>
+          <li>Validating optional Premium activation codes in Google Firebase Cloud Firestore and preventing unauthorized code sharing across multiple devices.</li>
+        </ul>
+      </li>
+      <li><strong>No Personal User Profiles in Firebase:</strong> Firebase Firestore stores only activation code metadata and an anonymized device lock hash; no personal user profiles or personal contact details are stored.</li>
     </ul>
 
-    <h2>6. Third-Party Services and Analytics</h2>
-    <p>VoiceTranscribe interfaces with the following third-party service providers solely to perform necessary app functions:</p>
+    <h2>5. Advertising (Google AdMob) &amp; Analytics</h2>
+    <p>To keep <strong>Transcribe AI: Voice to Text</strong> free for users who do not purchase an optional Premium activation code, the app displays Banner, Interstitial, and optional Rewarded Video advertisements powered by <strong>Google AdMob</strong> (Google Mobile Ads SDK).</p>
     <ul>
-      <li><strong>Google Speech Services (Android System):</strong> For real-time speech recognition.</li>
-      <li><strong>Google Translate & MyMemory:</strong> For language translation services.</li>
-      <li><strong>GitHub Gist:</strong> Used to periodically query a lightweight JSON configuration file to notify users if an updated version is available on Google Play or if scheduled server maintenance is ongoing.</li>
-      <li><strong>Google Connectivity Check (generate_204):</strong> Used to verify active Internet connectivity before attempting cloud translations.</li>
+      <li><strong>Data Collected and Shared by AdMob:</strong> Google AdMob may collect and share <strong>Device or other IDs</strong> (including the Google Advertising ID / AAID), IP address, basic app interaction data (ad impressions and clicks), and crash/performance diagnostics to deliver, personalize, measure ads, and prevent ad fraud.</li>
+      <li><strong>Your Choices:</strong> You can reset your Advertising ID or opt out of personalized advertising at any time in your Android device settings (<em>Settings &gt; Google &gt; Ads</em>). Users with an active Premium code do not see startup interstitial ads.</li>
+      <li><strong>Google's Privacy Policy:</strong> Learn more about how Google uses advertising data at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.</li>
     </ul>
 
-    <h2>7. Advertising & Monetization</h2>
-    <p>VoiceTranscribe currently <strong>does not contain any advertisements</strong> (no Google AdMob, Unity Ads, or third-party ad networks). We do not collect Google Advertising IDs (AAID), track user activity across third-party websites, or sell user information to data brokers.</p>
-
-    <h2>8. Security and Encryption in Transit</h2>
-    <p>All network communications between VoiceTranscribe and remote servers are encrypted using modern Transport Layer Security (TLS/HTTPS). This safeguards your data against unauthorized interception and eavesdropping during transit.</p>
-
-    <h2>9. Children's Privacy</h2>
-    <p>VoiceTranscribe is a general-purpose utility designed for adults, students, and professionals aged 13 and older. We do not knowingly collect or solicit personal information from children under the age of 13. If we become aware that personal information from a child under 13 has been collected, we will take immediate steps to delete such data.</p>
-
-    <h2>10. Changes to This Privacy Policy</h2>
-    <p>We may update our Privacy Policy periodically to reflect enhancements in application features or legal requirements. Any modifications will be posted with an updated effective date. We encourage users to review this page periodically.</p>
-
-    <h2>11. Contact & Support Information</h2>
-    <p>If you have questions, concerns, or requests regarding this Privacy Policy or your data, please contact our support team:</p>
+    <h2>6. Local Storage, Tokens &amp; User Control</h2>
     <ul>
-      <li><strong>Application:</strong> VoiceTranscribe & Translate</li>
-      <li><strong>Developer Contact:</strong> <a href="mailto:supportikio@gmail.com">supportikio@gmail.com</a></li>
-      <li><strong>Website:</strong> <a href="https://play.google.com/store/apps/details?id=com.ismailk.voicetranscribe" target="_blank">Google Play Store Listing</a></li>
+      <li><strong>Saved Transcripts &amp; History:</strong> Saved transcriptions and translations are stored locally on your device in private app storage (<code>AsyncStorage</code>). You can delete individual items or tap <strong>"Clear All History"</strong> in the History tab at any time.</li>
+      <li><strong>Local Token Balance:</strong> Free usage tokens earned from welcome bonuses or rewarded ads are stored locally on your device.</li>
+      <li><strong>Connectivity &amp; Version Checks:</strong> The app performs lightweight HTTPS checks (such as Google <code>generate_204</code> and update configuration checks) solely to verify internet availability on slow networks and notify you of available app updates.</li>
+    </ul>
+
+    <h2>7. Security and Encryption in Transit</h2>
+    <p>All data transmitted off your device by <strong>Transcribe AI: Voice to Text</strong> (including Device IDs, translation queries, Firebase code verification, and AdMob requests) is encrypted in transit using industry-standard HTTPS/TLS encryption.</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p><strong>Transcribe AI: Voice to Text</strong> is intended for general audiences aged 13 and older and is not directed at children under 13. We do not knowingly collect personal information from children under 13.</p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p><strong>IKIO</strong> (<strong>KHOUAIT ISMAIL</strong>) may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be posted on this page with an updated effective date.</p>
+
+    <h2>10. Contact &amp; Developer Information</h2>
+    <p>If you have any questions, concerns, or privacy requests regarding <strong>Transcribe AI: Voice to Text</strong>, please contact the developer:</p>
+    <ul>
+      <li><strong>Application Name:</strong> Transcribe AI: Voice to Text</li>
+      <li><strong>Application ID (Package Name):</strong> <code>com.ismailk.voicetranscribe</code></li>
+      <li><strong>Developer Name:</strong> IKIO</li>
+      <li><strong>Legal Entity / Publisher Name:</strong> KHOUAIT ISMAIL</li>
+      <li><strong>Support Email:</strong> <a href="mailto:supportikio@gmail.com">supportikio@gmail.com</a></li>
+      <li><strong>Developer Website:</strong> <a href="https://ismailoxiskh.github.io" target="_blank" rel="noopener noreferrer">https://ismailoxiskh.github.io</a></li>
+      <li><strong>Google Play Store Listing:</strong> <a href="https://play.google.com/store/apps/details?id=com.ismailk.voicetranscribe" target="_blank" rel="noopener noreferrer">https://play.google.com/store/apps/details?id=com.ismailk.voicetranscribe</a></li>
     </ul>
 
     <footer>
-      &copy; 2026 VoiceTranscribe Team. All rights reserved.
+      &copy; 2026 IKIO (KHOUAIT ISMAIL) &mdash; Transcribe AI: Voice to Text (<code>com.ismailk.voicetranscribe</code>). All rights reserved.
     </footer>
   </div>
 
